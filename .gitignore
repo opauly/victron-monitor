@@ -1,0 +1,11 @@
+# Ignore any local config overrides with real credentials
+*.env
+.env.*
+secrets.json
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
